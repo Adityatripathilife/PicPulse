@@ -14,10 +14,12 @@
 * **🎨 Modern UI/UX:** Built entirely with **Jetpack Compose** and Material 3, featuring a custom dark purple aesthetic (`#120E24` to `#07060F`), gradient borders, circular avatars, and a pulsing splash screen.
 
 ---
-<img width="251" height="498" alt="Screenshot 2026-08-01 at 6 58 37 PM" src="https://github.com/user-attachments/assets/d16799e5-8b5c-4d68-a31a-f7c62fddf02e" />
-<img width="253" height="487" alt="Screenshot 2026-08-01 at 6 56 51 PM" src="https://github.com/user-attachments/assets/3e74e1be-66a6-4ffc-93ee-d82c0238b821" />
-<img width="252" height="495" alt="Screenshot 2026-08-01 at 6 56 07 PM" src="https://github.com/user-attachments/assets/f05dd8f5-9424-47fd-a3f3-0f7481462418" />
-<img width="250" height="492" alt="Screenshot 2026-08-01 at 6 55 35 PM" src="https://github.com/user-attachments/assets/4262af97-4c96-46c9-a0a6-b1a4061e3d30" />
+<img width="253" height="493" alt="Screenshot 2026-08-01 at 8 52 09 PM" src="https://github.com/user-attachments/assets/18cbd77d-0904-4f58-9130-1764217b5005" />
+<img width="273" height="500" alt="Screenshot 2026-08-01 at 8 52 20 PM" src="https://github.com/user-attachments/assets/6dc5d5b0-65c6-4966-a9d8-dd29df4a5181" />
+<img width="266" height="493" alt="Screenshot 2026-08-01 at 8 52 51 PM" src="https://github.com/user-attachments/assets/2b92a9c8-860b-4d2b-8723-8a9e15c24338" />
+<img width="224" height="374" alt="Screenshot 2026-08-01 at 8 53 09 PM" src="https://github.com/user-attachments/assets/be63f16d-6155-497b-8de2-d68967e105d8" />
+<img width="225" height="362" alt="Screenshot 2026-08-01 at 8 53 19 PM" src="https://github.com/user-attachments/assets/2d285d0f-ae84-4bd7-b77e-e8d0fe1d4190" />
+
 
 
 ## 🛠️ Tech Stack & Architecture
